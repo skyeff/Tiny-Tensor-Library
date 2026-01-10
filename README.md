@@ -259,5 +259,6 @@ b = Tensor([[8], [-11], [-3]])
 # Back substitution yields solution
 ```
 
-Tensoria supplies the substrate; domain-specific algorithms remain yours to construct.
+Tensoria supplies the substrate; domain-specific algorithms remain yours to
+construct.
 

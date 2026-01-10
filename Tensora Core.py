@@ -1,21 +1,3 @@
-"""
-Tensoria — Biblioteca Matricial Elementar
-==========================================
-
-Arquitectura orientada a objectos para operações tensoriais fundamentais.
-Implementação compacta privilegiando composição de métodos, sobrecarga
-de operadores e encapsulamento estrutural.
-
-Dependências: nenhuma (Python puro).
-
-Convenções:
-- Tensor: lista aninhada homogénea de profundidade arbitrária
-- Escalar: número (int | float)
-- Forma (shape): tupla de dimensões
-- Eixo (axis): índice dimensional (0-indexado)
-"""
-
-
 class Tensor:
     """
     Contentor tensorial com álgebra elementar e análise numérica.
