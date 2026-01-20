@@ -261,4 +261,3 @@ b = Tensor([[8], [-11], [-3]])
 
 Tensoria supplies the substrate; domain-specific algorithms remain yours to
 construct.
-
