@@ -1,13 +1,6 @@
 class Tensor:
-    """
-    Contentor tensorial com álgebra elementar e análise numérica.
-    
-    Propriedades estruturais imutáveis após construção.
-    Operadores aritméticos (+, *, @) sobrecarregados.
-    """
-    
+   
     def __init__(self, data):
-        """Constrói tensor validando homogeneidade dimensional."""
         self.data = data
         self._shape = self._compute_shape(data)
         self._ndim = len(self._shape)
